@@ -1,4 +1,3 @@
-# Campus Dashboard Wiki
 Campus Dashboardの操作方法や内部動作の説明などを記したWikiです。
 
 <img width="1675" alt="Campus Dashboardのスクリーンショット" src="https://github.com/CoreNion/cp-dashboard/assets/70258493/a5f3b3f9-36f5-4e2f-8d0c-be101c448c51">
